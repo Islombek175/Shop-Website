@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products</title>
+<link rel="stylesheet" href="main.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo"><i class="fa-solid fa-crown"></i></div>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="#">Sign In</a>
+    <div class="cart">
+      <input type="checkbox" id="cart-toggle2">
+      <label for="cart-toggle2"><i class="fa-solid fa-bag-shopping"></i></label>
+      <div class="cart-dropdown">
+        <p>Your cart is empty</p>
+        <button onclick="goCheckout()">GO TO CHECKOUT</button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<section class="products">
+
+<!-- HATS -->
+<div id="hats" class="product-section">
+<h1>HATS</h1>
+<div class="product-grid">
+  <div class="product">
+    <img src="./pictures/hat1.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Brown Brim</span><span>$25</span></div>
+  </div>
+  <div class="product">
+    <img src="./pictures/hat2.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Blue Beanie</span><span>$18</span></div>
+  </div>
+  <div class="product">
+    <img src="./pictures/hat3.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Brown Cowboy</span><span>$35</span></div>
+  </div>
+  <div class="product">
+    <img src="./pictures/hat4.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Grey Brim</span><span>$25</span></div>
+  </div>
+</div>
+</div>
+
+<!-- JACKETS -->
+<div id="jackets" class="product-section">
+<h1>JACKETS</h1>
+<div class="product-grid">
+  <div class="product">
+    <img src="./pictures/jackets1.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Black Jacket</span><span>$90</span></div>
+  </div>
+  <div class="product">
+    <img src="./pictures/jackets2.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Denim Jacket</span><span>$70</span></div>
+  </div>
+  <div class="product">
+    <img src="./pictures/jackets3.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Blue Jacket</span><span>$65</span></div>
+  </div>
+  <div class="product">
+    <img src="./pictures/jackets4.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Brown Jacket</span><span>$85</span></div>
+  </div>
+</div>
+</div>
+
+<!-- SNEAKERS -->
+<div id="sneakers" class="product-section">
+<h1>SNEAKERS</h1>
+<div class="product-grid">
+  <div class="product">
+    <img src="./pictures/sneakers1.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Nike Air</span><span>$120</span></div>
+  </div>
+  <div class="product">
+    <img src="./pictures/sneakers2.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Adidas Runner</span><span>$110</span></div>
+  </div>
+    <div class="product">
+    <img src="./pictures/sneakers3.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Adidas Runner</span><span>$110</span></div>
+  </div>
+    <div class="product">
+    <img src="./pictures/sneakers4.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Adidas Runner</span><span>$110</span></div>
+  </div>
+</div>
+</div>
+
+<!-- WOMENS -->
+<div id="womens" class="product-section">
+<h1>WOMENS</h1>
+<div class="product-grid">
+  <div class="product">
+    <img src="./pictures/women1.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Red Dress</span><span>$80</span></div>
+  </div>
+  <div class="product">
+    <img src="./pictures/women2.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Blue Dress</span><span>$75</span></div>
+  </div>
+  <div class="product">
+    <img src="./pictures/women3.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Red Dress</span><span>$80</span></div>
+  </div>
+  <div class="product">
+    <img src="./pictures/women4.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Red Dress</span><span>$80</span></div>
+  </div>
+</div>
+</div>
+
+<!-- MENS -->
+<div id="mens" class="product-section">
+<h1>MENS</h1>
+<div class="product-grid">
+  <div class="product">
+    <img src="./pictures/men1.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Shirt</span><span>$45</span></div>
+  </div>
+  <div class="product">
+    <img src="./pictures/men2.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Pants</span><span>$60</span></div>
+  </div>
+  <div class="product">
+    <img src="./pictures/men3.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Pants</span><span>$60</span></div>
+  </div>
+  <div class="product">
+    <img src="./pictures/men4.jpg">
+    <div class="add">Add To Cart</div>
+    <div class="info"><span>Pants</span><span>$60</span></div>
+  </div>
+</div>
+</div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
